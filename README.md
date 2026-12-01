@@ -1,17 +1,34 @@
 # 抖音视频保存
 
-这个 LSPosed 模块用抖音长按菜单里的「保存至相册」保存普通视频。模块取播放资源，避开下载时添加的平台水印，保留画面原有的文字和标识。
+[![LSPosed 仓库](https://img.shields.io/badge/LSPosed-%E6%A8%A1%E5%9D%97%E4%BB%93%E5%BA%93-blue)](https://github.com/Xposed-Modules-Repo/io.github.nku100.douyinsave) [![最新版](https://img.shields.io/github/v/release/NKU100/DouyinSave?label=%E6%9C%80%E6%96%B0%E7%89%88)](https://github.com/NKU100/DouyinSave/releases/latest)
 
-## 安装
+[![构建](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FNKU100%2FDouyinSave%2Fbuild-badge-data%2Fbuild.json)](https://github.com/NKU100/DouyinSave/actions/workflows/build.yml) [![抖音适配](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FNKU100%2FDouyinSave%2Fcompatibility-badge-data%2Fdouyin.json)](https://github.com/NKU100/DouyinSave/actions/workflows/compatibility.yml)
 
-需要 Android 10 或更高版本、Root 和支持 API 102 的 LSPosed。 [下载正式版](https://github.com/Xposed-Modules-Repo/io.github.nku100.douyinsave/releases/latest)
+适配徽章显示最近一次适配流程检查的抖音版本和结果。绿色表示该版本通过了运行验证。 [已验证版本列表](https://github.com/NKU100/DouyinSave/blob/main/compatibility/versions.json)
 
-1. 安装 APK，在 LSPosed 中启用模块，并勾选抖音作用域。
-2. 强行停止抖音，再重新打开。
-3. 播放视频时长按画面，点击「保存至相册」。保存完成后可在系统相册查看。
+这是一个 LSPosed 模块，通过抖音长按菜单里的原生「保存至相册」下载无平台水印的普通视频。保存的文件使用抖音播放资源，保留作者加在画面里的文字和标识。
 
-如果安装时提示签名不一致，请先卸载旧调试版，再安装正式版并重新启用。
+## 下载
 
-## 兼容性与反馈
+- [DouyinSave 最新版](https://github.com/NKU100/DouyinSave/releases/latest)
+- [LSPosed 模块仓库最新版](https://github.com/Xposed-Modules-Repo/io.github.nku100.douyinsave/releases/latest)
 
-[支持的抖音版本](https://github.com/NKU100/DouyinSave/blob/main/compatibility/versions.json) · [源码](https://github.com/NKU100/DouyinSave) · [问题反馈](https://github.com/NKU100/DouyinSave/issues)
+## 安装与升级
+
+设备需运行 Android 10 或更高版本，已 Root，并安装支持 API 102 的 LSPosed。
+
+1. 安装模块 APK。
+2. 在 LSPosed 启用模块，并勾选抖音作用域。
+3. 强行停止抖音，再重新打开。
+
+如果安装时提示签名不一致，请先卸载旧调试版模块，再安装正式版并在 LSPosed 中启用。
+
+## 使用
+
+播放普通视频时长按画面，点「保存至相册」。原生选项为灰色时也可以点，结果以保存提示为准。保存成功后可在系统相册查看视频，文件位于 `Movies/Douyin`。
+
+## 反馈
+
+反馈时请附上抖音版本、模块版本、Android 版本和具体现象。 [GitHub Issues](https://github.com/NKU100/DouyinSave/issues)
+
+[运行时验证说明](https://github.com/NKU100/DouyinSave/blob/main/docs/runtime-smoke.md) · [第三方组件声明](https://github.com/NKU100/DouyinSave/blob/main/THIRD_PARTY_NOTICES.md)
